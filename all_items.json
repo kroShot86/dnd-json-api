@@ -465,29 +465,29 @@
     },
     {
       "item_type": "simple",
-      "name": "Арбалетные болты (20)",
-      "weight": 1.5,
+      "name": "Арбалетные болты",
+      "weight": 0.075,
       "count": 20,
       "description": "Боеприпасы для арбалета."
     },
     {
       "item_type": "simple",
-      "name": "Иглы для трубки (50)",
-      "weight": 1.0,
+      "name": "Иглы для трубки",
+      "weight": 0.05,
       "count": 50,
       "description": "Боеприпасы для духовой трубки."
     },
     {
       "item_type": "simple",
-      "name": "Снаряды для пращи (20)",
-      "weight": 1.5,
+      "name": "Снаряды для пращи",
+      "weight": 0.075,
       "count": 20,
       "description": "Боеприпасы для пращи."
     },
     {
       "item_type": "simple",
-      "name": "Стрелы (20)",
-      "weight": 1.0,
+      "name": "Стрелы",
+      "weight": 0.05,
       "count": 20,
       "description": "Боеприпасы для луков."
     },
